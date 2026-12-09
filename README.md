@@ -1,4 +1,4 @@
-# Active-Directory-Domain-Services-Windows-Server-2025-Lab
+# Active Director Domain Services Windows Server 2025 Lab
 
 **Project Overview**
 
