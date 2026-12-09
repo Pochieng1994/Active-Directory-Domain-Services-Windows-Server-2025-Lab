@@ -28,11 +28,13 @@ Shared Network Folders
 
 Network Drive Mapping
 
+
 **Lab Environment**
 
 **1 Windows Server 2025 VM:** Configured as the Domain Controller.
 
 **2 Windows 11 Pro VMs:** Joined to the Active Directory domain as client machines.
+
 
 **Project Implementation**
 
@@ -90,6 +92,7 @@ Mapped the shared folder as a network drive for the designated Tech users (T1 an
 
 This allowed authorized Tech department users to access shared network resources through their domain accounts.
 
+
 **Skills Demonstrated**
 
 Through this project, I gained hands-on experience with:
@@ -115,6 +118,7 @@ Shared folder and network share configuration
 Network drive mapping
 
 Managing access to shared network resources
+
 
 **Project Outcome**
 
